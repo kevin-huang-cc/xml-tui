@@ -6,7 +6,7 @@ import (
 )
 
 const (
-	RepositoryOwner = "mewtyunjay"
+	RepositoryOwner = "kevin-huang-cc"
 	RepositoryName  = "xml-tui"
 	BinaryName      = "xmlv"
 )
